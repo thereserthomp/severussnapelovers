@@ -1,0 +1,26 @@
+:::::::: grid
+::: g-col-4
+![](images/snape1.jpg)
+:::
+
+::: g-col-4
+![](images/snape2.jpg){width="364"}
+:::
+
+::: g-col-4
+![](images/snape3.jpg)
+:::
+
+::: g-col-4
+![](images/snape4.jpg)
+:::
+
+::: g-col-4
+![](images/snape5.jpg)
+:::
+::::::::
+
+---
+title: "Snape Gallery"
+format: html
+---

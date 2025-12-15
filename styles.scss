@@ -1,0 +1,38 @@
+/*-- scss:defaults --*/
+
+/* Slytherin Bootstrap overrides */
+$primary: #1A472A;
+$secondary: #2A623D;
+$body-bg: #2A623D ;
+$body-color: #E6E6E6;
+$link-color: #7FBF9A;
+$link-hover-color: #A3D9B1;
+
+
+/*-- scss:rules --*/
+
+/* Headings */
+h1, h2, h3, h4 {
+  color: #C0C0C0;
+}
+
+/* Navbar links */
+.navbar a {
+  color: #E6E6E6 !important;
+}
+
+.navbar a:hover {
+  color: #C0C0C0 !important;
+}
+
+/* Images */
+img {
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(26, 71, 42, 0.6);
+}
+
+/* Gallery hover effect */
+img:hover {
+  transform: scale(1.02);
+  transition: transform 0.2s ease-in-out;
+}

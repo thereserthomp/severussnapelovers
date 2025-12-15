@@ -1,5 +1,6 @@
 project:
   type: website
+  output-dir: docs
 
 website:
   title: "severussnapelovers"
@@ -7,15 +8,15 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - favorite-pictures.qmd
+      - best-qualities.qmd
+      - fantasy.qmd
 
 format:
   html:
     theme:
-      - cosmo
-      - brand
-    css: styles.css
-    toc: true
+      - trestles
+      - styles.scss
 
 editor: visual
 
